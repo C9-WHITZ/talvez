@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Quem é Herbie?</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="/favicon.ico" /> <!-- ✅ Corrige erro 404 -->
+</head>
+<body>
+  <div class="container">
+    <h1>🤖 Eu, Robô: Quem é Herbie?</h1>
+
+    <div class="form-group">
+      <input type="text" id="playerName" placeholder="Digite seu nome (ex: Susan Calvin)" />
+    </div>
+
+    <div class="form-group">
+      <input type="text" id="salaInput" placeholder="Sala (ex: A ou DEV)" />
+      <input type="password" id="senhaSala" placeholder="Senha da sala (se necessário)" />
+      <button onclick="entrarSala()">Entrar</button>
+    </div>
+
+    <div id="jogo" class="hidden">
+      <h2 id="sala-atual"></h2>
+      <div id="jogadores"></div>
+      <button id="startBtn" onclick="startGame()">Iniciar Jogo</button>
+      <button id="endBtn" onclick="finalizarPartida()">Finalizar Partida</button>
+
+      <div id="chat-log"></div>
+
+      <div id="resposta-div" class="hidden">
+        <input type="text" id="respostaInput" placeholder="Digite sua resposta aqui" />
+        <button id="enviarBtn" onclick="enviarResposta()">Enviar</button>
+      </div>
+
+      <div id="acusar" class="hidden">
+        <h3>Quem você acha que é Herbie?</h3>
+        <div id="lista-acusacoes"></div>
+      </div>
+
+      <div id="tabela-final" class="hidden"></div>
+    </div>
+  </div>
+
+  <script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
+
+
